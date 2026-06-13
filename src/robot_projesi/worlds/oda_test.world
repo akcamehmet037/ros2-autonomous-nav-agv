@@ -1,0 +1,65 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="mikro_ofis">
+    <!-- Işık ve Zemin -->
+    <include><uri>model://sun</uri></include>
+    <include><uri>model://ground_plane</uri></include>
+
+    <!-- DUVARLAR (30 m2 - 6x5) -->
+    <!-- Arka Duvar -->
+    <model name='wall_back'><static>1</static><pose>0 2.5 0.5 0 0 0</pose>
+      <link name='link'><collision name='c'><geometry><box><size>6 0.2 1</size></box></geometry></collision>
+      <visual name='v'><geometry><box><size>6 0.2 1</size></box></geometry><material><ambient>0.6 0.6 0.6 1</ambient></material></visual></link>
+    </model>
+
+    <!-- Ön Duvar -->
+    <model name='wall_front'><static>1</static><pose>0 -2.5 0.5 0 0 0</pose>
+      <link name='link'><collision name='c'><geometry><box><size>6 0.2 1</size></box></geometry></collision>
+      <visual name='v'><geometry><box><size>6 0.2 1</size></box></geometry><material><ambient>0.6 0.6 0.6 1</ambient></material></visual></link>
+    </model>
+
+    <!-- Sol Duvar -->
+    <model name='wall_left'><static>1</static><pose>-3 0 0.5 0 0 1.5708</pose>
+      <link name='link'><collision name='c'><geometry><box><size>5 0.2 1</size></box></geometry></collision>
+      <visual name='v'><geometry><box><size>5 0.2 1</size></box></geometry><material><ambient>0.6 0.6 0.6 1</ambient></material></visual></link>
+    </model>
+
+    <!-- Sağ Duvar -->
+    <model name='wall_right'><static>1</static><pose>3 0 0.5 0 0 1.5708</pose>
+      <link name='link'><collision name='c'><geometry><box><size>5 0.2 1</size></box></geometry></collision>
+      <visual name='v'><geometry><box><size>5 0.2 1</size></box></geometry><material><ambient>0.6 0.6 0.6 1</ambient></material></visual></link>
+    </model>
+
+    <!-- İRİLİ UFAKLI KÜP ENGELLER -->
+    <!-- Büyük Küp -->
+    <model name='box_large'><static>1</static><pose>1.5 1.2 0.5 0 0 0.3</pose>
+      <link name='link'><collision name='c'><geometry><box><size>0.8 0.8 1</size></box></geometry></collision>
+      <visual name='v'><geometry><box><size>0.8 0.8 1</size></box></geometry><material><ambient>0.1 0.4 0.8 1</ambient></material></visual></link>
+    </model>
+
+    <!-- Orta Boy Küp -->
+    <model name='box_med_1'><static>1</static><pose>-1.5 1.5 0.5 0 0 -0.5</pose>
+      <link name='link'><collision name='c'><geometry><box><size>0.5 0.5 1</size></box></geometry></collision>
+      <visual name='v'><geometry><box><size>0.5 0.5 1</size></box></geometry><material><ambient>0.8 0.2 0.2 1</ambient></material></visual></link>
+    </model>
+
+    <!-- Küçük Küp 1 -->
+    <model name='box_small_1'><static>1</static><pose>-1.8 -1.2 0.5 0 0 0.8</pose>
+      <link name='link'><collision name='c'><geometry><box><size>0.3 0.3 1</size></box></geometry></collision>
+      <visual name='v'><geometry><box><size>0.3 0.3 1</size></box></geometry><material><ambient>0.2 0.8 0.2 1</ambient></material></visual></link>
+    </model>
+
+    <!-- Küçük Küp 2 -->
+    <model name='box_small_2'><static>1</static><pose>1.8 -1.5 0.5 0 0 0</pose>
+      <link name='link'><collision name='c'><geometry><box><size>0.25 0.25 1</size></box></geometry></collision>
+      <visual name='v'><geometry><box><size>0.25 0.25 1</size></box></geometry><material><ambient>0.8 0.8 0.1 1</ambient></material></visual></link>
+    </model>
+
+    <!-- Uzun İnce Engel -->
+    <model name='box_slim'><static>1</static><pose>0 -1 0.5 0 0 1.2</pose>
+      <link name='link'><collision name='c'><geometry><box><size>0.2 0.6 1</size></box></geometry></collision>
+      <visual name='v'><geometry><box><size>0.2 0.6 1</size></box></geometry><material><ambient>0.5 0.1 0.5 1</ambient></material></visual></link>
+    </model>
+
+  </world>
+</sdf>
